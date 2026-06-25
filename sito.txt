@@ -1,4 +1,0 @@
-Titolo: Il Mio Sito Web
-Autore: giada
-Versione: 0.1
-Descrizione: progetto di test
